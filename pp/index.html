@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#10b981', 
+                        'secondary': '#0f766e', 
+                        'dark-bg': '#1f2937', 
+                        'light-text': '#f9fafb', 
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        
+        .page-section {
+            display: none;
+            min-height: calc(100vh - 80px); 
+        }
+        .nav-active {
+            color: #09765d; 
+            border-b-2 border-primary;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-light-text font-sans antialiased">
+
+    <header class="bg-dark-bg shadow-lg sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <h1 class="text-2xl font-bold text-primary tracking-wider">
+                &lt;DAGI'S COMPANY&gt;
+            </h1>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-lg font-medium hover:text-primary transition duration-300" onclick="showPage('home')">Home</a>
+                <a href="#about" class="nav-link text-lg font-medium hover:text-primary transition duration-300" onclick="showPage('about')">About</a>
+                <a href="#skills" class="nav-link text-lg font-medium hover:text-primary transition duration-300" onclick="showPage('skills')">Skills</a>
+                <a href="#portfolio" class="nav-link text-lg font-medium hover:text-primary transition duration-300" onclick="showPage('portfolio')">Portfolio</a>
+                <a href="#contact" class="nav-link text-lg font-medium hover:text-primary transition duration-300" onclick="showPage('contact')">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <section id="home" class="page-section flex items-center justify-center text-center">
+            <div class="py-12 md:py-30 max-w-7xl">
+                <h2 class="text-5xl md:text-57xl font-extrabold mb-4 leading-tight">
+                    Hi, I'm <span class="text-primary">DAGIM TAGEL</span>
+                </h2>
+                <p class="text-2xl text-gray-300 mb-8">
+                    A passionate Full-Stack Developer creating digital experiences that are functional and beautiful.
+                </p>
+                <a href="#portfolio" class="inline-block px-8 py-3 text-lg font-semibold bg-primary text-gray-900 rounded-lg shadow-xl hover:bg-secondary transition duration-300" onclick="showPage('portfolio')">
+                    View My Work
+                </a>
+            </div>
+        </section>
+        <section id="about" class="page-section pt-8">
+            <div class="bg-dark-bg p-8 md:p-12 rounded-xl shadow-2xl">
+                <h2 class="text-4xl font-bold text-primary mb-6 border-b-2 border-primary pb-2">About Me</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="md:col-span-2 text-lg space-y-4 text-gray-300">
+                        <p>
+                            I am a dedicated software engineer with 5 years of experience in developing robust web applications. My journey started with a fascination for how technology can solve real-world problems efficiently. I thrive in dynamic environments and enjoy taking ownership of complex projects from concept to deployment.
+                        </p>
+                        <p>
+                            My core expertise lies in the JavaScript ecosystem, specifically using React/Angular on the frontend and Node.js/Python on the backend. I believe in writing clean, scalable, and well-tested code, always prioritizing user experience and performance.
+                        </p>
+                        <p>
+                            When I'm not coding, you can find me hiking local trails, exploring new coffee shops, or contributing to open-source projects. I am currently looking for new challenges where I can leverage my skills to build innovative products.
+                        </p>
+                    </div>
+                    <div class="md:col-span-1 flex justify-center items-start">
+                        <div class="w-48 h-48 bg-gray-700 rounded-full flex items-center justify-center text-6xl text-primary font-bold shadow-inner">
+                            AJ
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="skills" class="page-section pt-8">
+            <div class="p-8 md:p-12 rounded-xl">
+                <h2 class="text-4xl font-bold text-primary mb-8 text-center border-b-2 border-primary inline-block mx-auto pb-2">Technical Skills</h2>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <div class="bg-dark-bg p-6 rounded-xl shadow-lg hover:shadow-primary/50 transition duration-300 transform hover:scale-[1.02]">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Frontend</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>• HTML5, CSS3, JavaScript (ES6+)</li>
+                            <li>• React, Angular</li>
+                            <li>• Tailwind CSS, SASS</li>
+                            <li>• Responsive Design</li>
+                        </ul>
+                    </div>
+                    <div class="bg-dark-bg p-6 rounded-xl shadow-lg hover:shadow-primary/50 transition duration-300 transform hover:scale-[1.02]">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Backend</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>• Node.js (Express)</li>
+                            <li>• Python (Django, Flask)</li>
+                            <li>• RESTful APIs</li>
+                            <li>• Authentication (JWT)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-dark-bg p-6 rounded-xl shadow-lg hover:shadow-primary/50 transition duration-300 transform hover:scale-[1.02]">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">Databases</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>• PostgreSQL, MySQL</li>
+                            <li>• MongoDB (NoSQL)</li>
+                            <li>• Firebase/Firestore</li>
+                            <li>• Data Modeling</li>
+                        </ul>
+                    </div>
+                    <div class="bg-dark-bg p-6 rounded-xl shadow-lg hover:shadow-primary/50 transition duration-300 transform hover:scale-[1.02]">
+                        <h3 class="text-xl font-semibold mb-3 text-primary">DevOps & Tools</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>• Git / GitHub</li>
+                            <li>• Docker, AWS Basics</li>
+                            <li>• CI/CD (GitHub Actions)</li>
+                            <li>• Webpack, Vite</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="portfolio" class="page-section pt-8">
+            <div class="p-8 md:p-12 rounded-xl">
+                <h2 class="text-4xl font-bold text-primary mb-8 text-center border-b-2 border-primary inline-block mx-auto pb-2">Featured Projects</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-dark-bg rounded-xl overflow-hidden shadow-2xl">
+                        <img src="https://placehold.co/600x400/10b981/ffffff?text=E-Commerce+API" alt="Project 1 Mockup" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-text mb-2">Modern E-Commerce Backend</h3>
+                            <p class="text-gray-400 text-sm mb-4">
+                                High-performance Node.js REST API with PostgreSQL. Features include secure authentication and advanced inventory management.
+                            </p>
+                            <a href="#" class="text-primary hover:underline text-sm font-semibold">View Source Code &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-dark-bg rounded-xl overflow-hidden shadow-2xl">
+                        <img src="https://placehold.co/600x400/0f766e/ffffff?text=Task+Manager+App" alt="Project 2 Mockup" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-text mb-2">Real-Time Task Manager</h3>
+                            <p class="text-gray-400 text-sm mb-4">
+                                A collaborative task board built with React and Firestore for real-time synchronization and drag-and-drop functionality.
+                            </p>
+                            <a href="#" class="text-primary hover:underline text-sm font-semibold">View Live Demo &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-dark-bg rounded-xl overflow-hidden shadow-2xl">
+                        <img src="https://placehold.co/600x400/374151/ffffff?text=Data+Visualization" alt="Project 3 Mockup" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-text mb-2">Interactive Data Dashboard</h3>
+                            <p class="text-gray-400 text-sm mb-4">
+                                Python backend serving data to a dynamic Angular frontend for complex data visualization using D3.js.
+                            </p>
+                            <a href="#" class="text-primary hover:underline text-sm font-semibold">View Details &rarr;</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="text-center mt-12">
+                     <button class="px-6 py-2 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-gray-900 transition duration-300">
+                        See All Projects
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="page-section pt-8">
+            <div class="bg-dark-bg p-8 md:p-12 rounded-xl shadow-2xl max-w-2xl mx-auto">
+                <h2 class="text-4xl font-bold text-primary mb-6 text-center">Get In Touch</h2>
+                <p class="text-center text-gray-300 mb-8">
+                    I am currently open to new opportunities. Feel free to send me a message!
+                </p>
+
+                <form id="contactForm" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-300 mb-1">Name</label>
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-light-text focus:ring-primary focus:border-primary transition duration-300">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Email</label>
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-light-text focus:ring-primary focus:border-primary transition duration-300">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-300 mb-1">Message</label>
+                        <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-light-text focus:ring-primary focus:border-primary transition duration-300"></textarea>
+                    </div>
+                    <button type="submit" class="w-full px-6 py-3 text-lg font-semibold bg-primary text-gray-900 rounded-lg shadow-xl hover:bg-secondary transition duration-300">
+                        Send Message
+                    </button>
+                    <div id="contactMessage" class="mt-4 text-center hidden p-3 rounded-lg bg-green-900/50 text-primary"></div>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+    <footer class="bg-dark-bg mt-12 py-6 text-center text-gray-400">
+        <p>&copy; <span id="currentYear"></span> DAGIM TAGEL. All rights reserved.</p>
+    </footer>
+
+    <script>
+
+        const sections = ['home', 'about', 'skills', 'portfolio', 'contact'];
+        function showPage(pageId) {
+            if (!sections.includes(pageId)) {
+                console.error('Invalid page ID:', pageId);
+                return;
+            }
+            document.querySelectorAll('.page-section').forEach(section => {
+                section.style.display = 'none';
+            });
+            const activeSection = document.getElementById(pageId);
+            if (activeSection) {
+                activeSection.style.display = 'block';
+            }
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('nav-active');
+            });
+
+            const activeLink = document.querySelector(`.nav-link[href="#${pageId}"]`);
+            if (activeLink) {
+                activeLink.classList.add('nav-active');
+            }
+            history.pushState(null, '', `#${pageId}`);
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            const hash = window.location.hash.replace('#', '');
+            const initialPage = sections.includes(hash) ? hash : 'home';
+            showPage(initialPage);
+            window.addEventListener('hashchange', () => {
+                const newHash = window.location.hash.replace('#', '');
+                if (sections.includes(newHash)) {
+                    showPage(newHash);
+                }
+            });
+            const contactForm = document.getElementById('contactForm');
+            const contactMessage = document.getElementById('contactMessage');
+
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = document.getElementById('name').value;
+
+                contactMessage.textContent = `Thank you, ${name}! Your message has been received. I'll get back to you shortly.`;
+                contactMessage.classList.remove('hidden');
+                contactForm.reset();
+                setTimeout(() => {
+                    contactMessage.classList.add('hidden');
+                }, 5000);
+            });
+        });
+    </script>
+
+</body>
+</html>
